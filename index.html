@@ -3,25 +3,88 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My First Webpage</title>
+  <title>My Simple Website</title>
   <style>
     body {
-      font-family: Arial, sans-serif;
-      background-color: #f4f4f4;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #0078d7;
+      color: white;
+      padding: 15px 0;
       text-align: center;
-      padding: 50px;
     }
-    h1 {
-      color: #333;
+
+    nav {
+      background-color: #005ea6;
+      padding: 10px 0;
     }
-    p {
-      color: #555;
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      padding: 30px;
+      text-align: center;
+    }
+
+    button {
+      background-color: #0078d7;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #005ea6;
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
     }
   </style>
 </head>
 <body>
-  <h1>Welcome to My Webpage</h1>
-  <p>This is a basic HTML page with a little bit of styling.</p>
-  <button onclick="alert('Hello! Thanks for clicking!')">Click Me</button>
+  <header>
+    <h1>Welcome to My Simple Website</h1>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Projects</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <main>
+    <h2>Hello, World!</h2>
+    <p>This is a simple example webpage built with HTML and CSS.</p>
+    <button onclick="alert('You clicked the button!')">Click Me</button>
+  </main>
+
+  <footer>
+    &copy; 2025 My Simple Website | All Rights Reserved
+  </footer>
 </body>
 </html>
+
